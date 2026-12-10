@@ -44,7 +44,9 @@ def _git() -> dict:
             return subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
         except (OSError, subprocess.CalledProcessError):
             return ""
-    return {"commit": run("rev-parse", "HEAD"), "dirty": bool(run("status", "--porcelain"))}
+    # Tracked source/config changes only; generated results and cached annotations do not count.
+    status = run("status", "--porcelain", "--untracked-files=no", "--", ".", ":!results", ":!data/probe_symbols.json")
+    return {"commit": run("rev-parse", "HEAD"), "dirty": bool(status)}
 
 
 def provenance(cfg: Config, config_path: Path, commands: list[str], seconds: float) -> dict:
@@ -152,6 +154,8 @@ def main(argv=None) -> None:
             from .external import run
             _save("external_validation.json", run(cfg))
         elif c == "report":
+            if a.command == "all":  # the report reads run.json, so write provenance first
+                _save("run.json", provenance(cfg, a.config, [a.command], time.time() - t0))
             from .report import write_report
             log.info("wrote %s", write_report())
         elif c == "train":
@@ -167,7 +171,7 @@ def main(argv=None) -> None:
                 out.to_csv(a.output)
             else:
                 print(out.to_csv())
-    if a.command in ("benchmark", "all"):
+    if a.command == "benchmark":
         _save("run.json", provenance(cfg, a.config, [a.command], time.time() - t0))
 
 
