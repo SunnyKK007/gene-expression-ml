@@ -1,0 +1,1810 @@
+{
+ "Brain_GSE50161": [
+  {
+   "probe": "212993_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.23804711387966537,
+   "gene": "NACC2"
+  },
+  {
+   "probe": "216073_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.1940224967997372,
+   "gene": "ANKRD34C"
+  },
+  {
+   "probe": "204933_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.16426292930249273,
+   "gene": "TNFRSF11B"
+  },
+  {
+   "probe": "201876_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.14863994417675638,
+   "gene": "PON2"
+  },
+  {
+   "probe": "209109_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.14594503951560778,
+   "gene": "TSPAN6"
+  },
+  {
+   "probe": "204932_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.14390468064595285,
+   "gene": "TNFRSF11B"
+  },
+  {
+   "probe": "212636_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.13005972871914315,
+   "gene": "QKI"
+  },
+  {
+   "probe": "233516_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.1299871043473884,
+   "gene": "SPAG17"
+  },
+  {
+   "probe": "204465_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.12648046308856487,
+   "gene": "INA"
+  },
+  {
+   "probe": "231220_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.12526330406406241,
+   "gene": "CELF4"
+  },
+  {
+   "probe": "220156_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.12131846162086923,
+   "gene": "CLXN"
+  },
+  {
+   "probe": "230706_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.11909002936071326,
+   "gene": "CAMK2N2"
+  },
+  {
+   "probe": "230763_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.1189474516546683,
+   "gene": "SPATA17"
+  },
+  {
+   "probe": "239500_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.113090309894649,
+   "gene": "CLXN"
+  },
+  {
+   "probe": "213395_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.1033667964613751,
+   "gene": "MLC1"
+  },
+  {
+   "probe": "229818_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.09159547411525287,
+   "gene": "SVOP"
+  },
+  {
+   "probe": "241310_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.09071933636568681,
+   "gene": "NEK5"
+  },
+  {
+   "probe": "242162_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.08545106702385472,
+   "gene": "DAW1"
+  },
+  {
+   "probe": "216663_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.08248896328958663,
+   "gene": "ZMYND10"
+  },
+  {
+   "probe": "220308_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.08106342603315549,
+   "gene": "CFAP45"
+  },
+  {
+   "probe": "226872_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.07869849786614896,
+   "gene": "RFX2"
+  },
+  {
+   "probe": "205932_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.07548366747399222,
+   "gene": "MSX1"
+  },
+  {
+   "probe": "240065_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.0647320725899866,
+   "gene": "FAM81B"
+  },
+  {
+   "probe": "220591_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.06141941140080321,
+   "gene": "EFHC2"
+  },
+  {
+   "probe": "1555082_a_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.05881792067477302,
+   "gene": "NEK11"
+  },
+  {
+   "probe": "205906_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.05794322136901217,
+   "gene": "FOXJ1"
+  },
+  {
+   "probe": "1555804_a_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.05675941501661964,
+   "gene": "MAP3K19"
+  },
+  {
+   "probe": "240275_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.04997645826705473,
+   "gene": "ARMC3"
+  },
+  {
+   "probe": "1562371_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.04749613973229182,
+   "gene": "VWA3B"
+  },
+  {
+   "probe": "231077_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.036740453860704514,
+   "gene": "CFAP126"
+  },
+  {
+   "probe": "238966_at",
+   "frequency": 0.99,
+   "mean_abs_coef": 0.11003845454533381,
+   "gene": "CELF4"
+  },
+  {
+   "probe": "223654_s_at",
+   "frequency": 0.99,
+   "mean_abs_coef": 0.09395807909898808,
+   "gene": "CELF4"
+  },
+  {
+   "probe": "237585_at",
+   "frequency": 0.99,
+   "mean_abs_coef": 0.06033782227796364,
+   "gene": "CFAP96"
+  },
+  {
+   "probe": "217763_s_at",
+   "frequency": 0.97,
+   "mean_abs_coef": 0.21980030286601707,
+   "gene": "RAB31"
+  },
+  {
+   "probe": "242999_at",
+   "frequency": 0.97,
+   "mean_abs_coef": 0.12458627946819559,
+   "gene": "ARHGEF7"
+  },
+  {
+   "probe": "1552269_at",
+   "frequency": 0.97,
+   "mean_abs_coef": 0.07761915674860484,
+   "gene": "SPATA17"
+  },
+  {
+   "probe": "238100_at",
+   "frequency": 0.96,
+   "mean_abs_coef": 0.09776880757080302,
+   "gene": "AAK1"
+  },
+  {
+   "probe": "236915_at",
+   "frequency": 0.96,
+   "mean_abs_coef": 0.07198735191264334,
+   "gene": "CFAP96"
+  },
+  {
+   "probe": "231084_at",
+   "frequency": 0.96,
+   "mean_abs_coef": 0.04809266870969467,
+   "gene": "CFAP43"
+  },
+  {
+   "probe": "228100_at",
+   "frequency": 0.95,
+   "mean_abs_coef": 0.07304563031367527,
+   "gene": "CIMAP3"
+  },
+  {
+   "probe": "219182_at",
+   "frequency": 0.95,
+   "mean_abs_coef": 0.07130278193957279,
+   "gene": "TMEM231"
+  },
+  {
+   "probe": "237168_at",
+   "frequency": 0.94,
+   "mean_abs_coef": 0.07332231707652223,
+   "gene": "NEK5"
+  },
+  {
+   "probe": "214998_at",
+   "frequency": 0.93,
+   "mean_abs_coef": 0.07591275204668603,
+   "gene": "AAK1"
+  },
+  {
+   "probe": "1553635_s_at",
+   "frequency": 0.93,
+   "mean_abs_coef": 0.06548039298569096,
+   "gene": "DYNLT5"
+  },
+  {
+   "probe": "217762_s_at",
+   "frequency": 0.92,
+   "mean_abs_coef": 0.21325818419550857,
+   "gene": "RAB31"
+  },
+  {
+   "probe": "230093_at",
+   "frequency": 0.92,
+   "mean_abs_coef": 0.043058571773968934,
+   "gene": "RSPH1"
+  },
+  {
+   "probe": "205186_at",
+   "frequency": 0.91,
+   "mean_abs_coef": 0.0891452106609099,
+   "gene": "DNALI1"
+  },
+  {
+   "probe": "239916_at",
+   "frequency": 0.91,
+   "mean_abs_coef": 0.037353347419014915,
+   "gene": "CFAP52"
+  },
+  {
+   "probe": "210232_at",
+   "frequency": 0.9,
+   "mean_abs_coef": 0.11818347399308772,
+   "gene": "CDC42"
+  },
+  {
+   "probe": "236085_at",
+   "frequency": 0.9,
+   "mean_abs_coef": 0.04889100210683871,
+   "gene": "CAPSL"
+  },
+  {
+   "probe": "217231_s_at",
+   "frequency": 0.85,
+   "mean_abs_coef": 0.10807220490802492,
+   "gene": "MAST1"
+  },
+  {
+   "probe": "1563646_a_at",
+   "frequency": 0.85,
+   "mean_abs_coef": 0.10500048153911846,
+   "gene": "TMEM67"
+  },
+  {
+   "probe": "217764_s_at",
+   "frequency": 0.84,
+   "mean_abs_coef": 0.18438557476492679,
+   "gene": "RAB31"
+  },
+  {
+   "probe": "214230_at",
+   "frequency": 0.82,
+   "mean_abs_coef": 0.11804079135459844,
+   "gene": "CDC42"
+  },
+  {
+   "probe": "228422_at",
+   "frequency": 0.81,
+   "mean_abs_coef": 0.08936809121889057,
+   "gene": "LHFPL4"
+  },
+  {
+   "probe": "214956_at",
+   "frequency": 0.81,
+   "mean_abs_coef": 0.08546227113875483,
+   "gene": "AAK1"
+  },
+  {
+   "probe": "1562309_s_at",
+   "frequency": 0.8,
+   "mean_abs_coef": 0.18627980298080024,
+   "gene": "PHF21B"
+  }
+ ],
+ "Leukemia_GSE28497": [
+  {
+   "probe": "206231_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.37272925734136814,
+   "gene": "KCNN1"
+  },
+  {
+   "probe": "204030_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.3597395944567737,
+   "gene": "IQCJ-SCHIP1"
+  },
+  {
+   "probe": "213558_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.3124917149255991,
+   "gene": "PCLO"
+  },
+  {
+   "probe": "204852_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.2821682451144191,
+   "gene": "PTPN7"
+  },
+  {
+   "probe": "206033_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.2686118169991106,
+   "gene": "DSC3"
+  },
+  {
+   "probe": "220068_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.2675423002720302,
+   "gene": "VPREB3"
+  },
+  {
+   "probe": "205109_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.264791498227033,
+   "gene": "ARHGEF4"
+  },
+  {
+   "probe": "209568_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.24382594034807942,
+   "gene": "RGL1"
+  },
+  {
+   "probe": "221773_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.24013688043252462,
+   "gene": "ELK3"
+  },
+  {
+   "probe": "213317_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.23774412700128233,
+   "gene": "CLIC5"
+  },
+  {
+   "probe": "212148_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.23321024857057368,
+   "gene": "PBX1"
+  },
+  {
+   "probe": "212151_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.23259509751592222,
+   "gene": "PBX1"
+  },
+  {
+   "probe": "219686_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.2207266119662861,
+   "gene": "STK32B"
+  },
+  {
+   "probe": "205456_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.21769183657524724,
+   "gene": "CD3E"
+  },
+  {
+   "probe": "222217_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.20809260209238964,
+   "gene": "SLC27A3"
+  },
+  {
+   "probe": "203372_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.2078954912320059,
+   "gene": "SOCS2"
+  },
+  {
+   "probe": "205253_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.20681620219816782,
+   "gene": "PBX1"
+  },
+  {
+   "probe": "221969_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.19938201494031188,
+   "gene": "PAX5"
+  },
+  {
+   "probe": "204890_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.19866175487250298,
+   "gene": "LCK"
+  },
+  {
+   "probe": "206398_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.19689158536257004,
+   "gene": "CD19"
+  },
+  {
+   "probe": "221113_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.19678884329993881,
+   "gene": "WNT16"
+  },
+  {
+   "probe": "213792_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.19502166644919977,
+   "gene": "INSR"
+  },
+  {
+   "probe": "219528_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.19437825433729966,
+   "gene": "BCL11B"
+  },
+  {
+   "probe": "203373_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.19267141526200618,
+   "gene": "SOCS2"
+  },
+  {
+   "probe": "218829_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.19027411422966534,
+   "gene": "CHD7"
+  },
+  {
+   "probe": "206028_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.17724894912966682,
+   "gene": "MERTK"
+  },
+  {
+   "probe": "209772_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.17262160484446087,
+   "gene": "CD24"
+  },
+  {
+   "probe": "206804_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.16263924729892396,
+   "gene": "CD3G"
+  },
+  {
+   "probe": "211913_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.16070742757000378,
+   "gene": "MERTK"
+  },
+  {
+   "probe": "266_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.15614935681155526,
+   "gene": "CD24"
+  },
+  {
+   "probe": "212387_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.15588485665194735,
+   "gene": "TCF4"
+  },
+  {
+   "probe": "212386_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.15402233276061117,
+   "gene": "TCF4"
+  },
+  {
+   "probe": "202796_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.15394510929575342,
+   "gene": "SYNPO"
+  },
+  {
+   "probe": "213891_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.1474743281633973,
+   "gene": "TCF4"
+  },
+  {
+   "probe": "217147_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.14536624931988434,
+   "gene": "TRAT1"
+  },
+  {
+   "probe": "209995_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.14249336359559892,
+   "gene": "TCL1A"
+  },
+  {
+   "probe": "202113_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.13915636495914793,
+   "gene": "SNX2"
+  },
+  {
+   "probe": "220418_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.13503283245670758,
+   "gene": "UBASH3A"
+  },
+  {
+   "probe": "204670_x_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.13331684156772275,
+   "gene": "HLA-DRB1"
+  },
+  {
+   "probe": "208650_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.13106390549498176,
+   "gene": "CD24"
+  },
+  {
+   "probe": "213539_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.12405836533140015,
+   "gene": "CD3D"
+  },
+  {
+   "probe": "39318_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.1225685706721717,
+   "gene": "TCL1A"
+  },
+  {
+   "probe": "203753_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.12164022991918275,
+   "gene": "TCF4"
+  },
+  {
+   "probe": "207655_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.12032879945688565,
+   "gene": "BLNK"
+  },
+  {
+   "probe": "217478_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.11894022308667206,
+   "gene": "HLA-DMA"
+  },
+  {
+   "probe": "200832_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.11695648927774287,
+   "gene": "SCD"
+  },
+  {
+   "probe": "222146_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.11500691753129627,
+   "gene": "TCF4"
+  },
+  {
+   "probe": "208651_x_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.10750995045606909,
+   "gene": "CD24"
+  },
+  {
+   "probe": "215193_x_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.1047335034683789,
+   "gene": "HLA-DQB1"
+  },
+  {
+   "probe": "201137_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.10247040983336547,
+   "gene": "HLA-DPB1"
+  },
+  {
+   "probe": "214551_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.10093859254103588,
+   "gene": "CD7"
+  },
+  {
+   "probe": "211991_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.0975262898534355,
+   "gene": "HLA-DPA1"
+  },
+  {
+   "probe": "209312_x_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.09710820281519211,
+   "gene": "HLA-DQB1"
+  },
+  {
+   "probe": "211990_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.09491882598004221,
+   "gene": "HLA-DPA1"
+  },
+  {
+   "probe": "209619_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.09380193058387506,
+   "gene": "CD74"
+  },
+  {
+   "probe": "209771_x_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.09339213329477973,
+   "gene": "CD24"
+  },
+  {
+   "probe": "209199_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.0877232350197255,
+   "gene": "MEF2C"
+  },
+  {
+   "probe": "216379_x_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.08432749082150048,
+   "gene": "CD24"
+  },
+  {
+   "probe": "211211_x_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.07154258537779434,
+   "gene": "SH2D1A"
+  },
+  {
+   "probe": "211209_x_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.07062175439129664,
+   "gene": "SH2D1A"
+  },
+  {
+   "probe": "210116_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.07043628914288723,
+   "gene": "SH2D1A"
+  },
+  {
+   "probe": "210982_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.06678473424194634,
+   "gene": "HLA-DRA"
+  },
+  {
+   "probe": "208306_x_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.06465722786760823,
+   "gene": "HLA-DRB1"
+  },
+  {
+   "probe": "214049_x_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.05951225707756999,
+   "gene": "CD7"
+  },
+  {
+   "probe": "208894_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.059290299784074164,
+   "gene": "HLA-DRA"
+  },
+  {
+   "probe": "211210_x_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.049920208039889745,
+   "gene": "SH2D1A"
+  },
+  {
+   "probe": "219463_at",
+   "frequency": 0.99,
+   "mean_abs_coef": 0.5084519591282756,
+   "gene": "LAMP5"
+  },
+  {
+   "probe": "201349_at",
+   "frequency": 0.99,
+   "mean_abs_coef": 0.43734288467677146,
+   "gene": "NHERF1"
+  },
+  {
+   "probe": "206181_at",
+   "frequency": 0.99,
+   "mean_abs_coef": 0.1919706069848426,
+   "gene": "SLAMF1"
+  },
+  {
+   "probe": "205297_s_at",
+   "frequency": 0.99,
+   "mean_abs_coef": 0.18953853994136508,
+   "gene": "CD79B"
+  },
+  {
+   "probe": "205769_at",
+   "frequency": 0.98,
+   "mean_abs_coef": 0.1955162420902911,
+   "gene": "SLC27A2"
+  },
+  {
+   "probe": "205049_s_at",
+   "frequency": 0.98,
+   "mean_abs_coef": 0.1112481335721416,
+   "gene": "CD79A"
+  },
+  {
+   "probe": "204446_s_at",
+   "frequency": 0.97,
+   "mean_abs_coef": 0.34184006832740277,
+   "gene": "ALOX5"
+  },
+  {
+   "probe": "202114_at",
+   "frequency": 0.97,
+   "mean_abs_coef": 0.11445757283562585,
+   "gene": "SNX2"
+  },
+  {
+   "probe": "218966_at",
+   "frequency": 0.95,
+   "mean_abs_coef": 0.375001733107187,
+   "gene": "MYO5C"
+  },
+  {
+   "probe": "206032_at",
+   "frequency": 0.93,
+   "mean_abs_coef": 0.26687387843468935,
+   "gene": "DSC3"
+  },
+  {
+   "probe": "211005_at",
+   "frequency": 0.93,
+   "mean_abs_coef": 0.11974095064814202,
+   "gene": "LAT"
+  },
+  {
+   "probe": "209881_s_at",
+   "frequency": 0.91,
+   "mean_abs_coef": 0.09190991826026206,
+   "gene": "LAT"
+  },
+  {
+   "probe": "207112_s_at",
+   "frequency": 0.9,
+   "mean_abs_coef": 0.24133336629139437,
+   "gene": "GAB1"
+  },
+  {
+   "probe": "204777_s_at",
+   "frequency": 0.9,
+   "mean_abs_coef": 0.05267555343696736,
+   "gene": "MAL"
+  },
+  {
+   "probe": "205504_at",
+   "frequency": 0.89,
+   "mean_abs_coef": 0.22347948159495043,
+   "gene": "BTK"
+  },
+  {
+   "probe": "209200_at",
+   "frequency": 0.88,
+   "mean_abs_coef": 0.11339586486112346,
+   "gene": "MEF2C"
+  },
+  {
+   "probe": "205267_at",
+   "frequency": 0.87,
+   "mean_abs_coef": 0.15148060237918617,
+   "gene": "POU2AF1"
+  },
+  {
+   "probe": "204891_s_at",
+   "frequency": 0.87,
+   "mean_abs_coef": 0.1355713427877511,
+   "gene": "LCK"
+  },
+  {
+   "probe": "222288_at",
+   "frequency": 0.87,
+   "mean_abs_coef": 0.08640498822569163,
+   "gene": ""
+  },
+  {
+   "probe": "219330_at",
+   "frequency": 0.86,
+   "mean_abs_coef": 0.21305451302354397,
+   "gene": "VANGL1"
+  },
+  {
+   "probe": "211656_x_at",
+   "frequency": 0.84,
+   "mean_abs_coef": 0.24200341306074252,
+   "gene": "HLA-DQB1"
+  },
+  {
+   "probe": "216191_s_at",
+   "frequency": 0.84,
+   "mean_abs_coef": 0.10859585816295651,
+   "gene": "TRDV3"
+  },
+  {
+   "probe": "210038_at",
+   "frequency": 0.83,
+   "mean_abs_coef": 0.1809376552325881,
+   "gene": "PRKCQ"
+  },
+  {
+   "probe": "219191_s_at",
+   "frequency": 0.81,
+   "mean_abs_coef": 0.1645349458899032,
+   "gene": "BIN2"
+  }
+ ],
+ "Breast_GSE45827": [
+  {
+   "probe": "205225_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.3088348695559598,
+   "gene": "ESR1"
+  },
+  {
+   "probe": "228241_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.26252411118776886,
+   "gene": "AGR3"
+  },
+  {
+   "probe": "216836_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.2252867124559852,
+   "gene": "ERBB2"
+  },
+  {
+   "probe": "224447_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.22024652146370471,
+   "gene": "MIEN1"
+  },
+  {
+   "probe": "218211_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.16150222887185006,
+   "gene": "MLPH"
+  },
+  {
+   "probe": "1552619_a_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.14485648518400074,
+   "gene": "ANLN"
+  },
+  {
+   "probe": "229150_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.1364865090281944,
+   "gene": ""
+  },
+  {
+   "probe": "244674_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.10458203718860165,
+   "gene": ""
+  },
+  {
+   "probe": "222608_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.10212141801949098,
+   "gene": "ANLN"
+  },
+  {
+   "probe": "239243_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.09750155868456087,
+   "gene": "ZNF638"
+  },
+  {
+   "probe": "203362_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.09498212744504704,
+   "gene": "MAD2L1"
+  },
+  {
+   "probe": "230332_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.08954580613512242,
+   "gene": "ZCCHC7"
+  },
+  {
+   "probe": "238883_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.08544899302059622,
+   "gene": ""
+  },
+  {
+   "probe": "213226_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.08208938775247303,
+   "gene": "CCNA2"
+  },
+  {
+   "probe": "204825_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.07929749119376375,
+   "gene": "MELK"
+  },
+  {
+   "probe": "225687_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.07872463268266366,
+   "gene": "SACK1D"
+  },
+  {
+   "probe": "207828_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.07597726179210156,
+   "gene": "CENPF"
+  },
+  {
+   "probe": "206364_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.0751665982358287,
+   "gene": "KIF14"
+  },
+  {
+   "probe": "210052_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.0737315808264173,
+   "gene": "TPX2"
+  },
+  {
+   "probe": "203418_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.07243991123570077,
+   "gene": "CCNA2"
+  },
+  {
+   "probe": "217757_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.0720759122484282,
+   "gene": "A2M"
+  },
+  {
+   "probe": "202878_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.07028117085538405,
+   "gene": "CD93"
+  },
+  {
+   "probe": "211990_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.06807189125137764,
+   "gene": "HLA-DPA1"
+  },
+  {
+   "probe": "204962_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.06736727717051313,
+   "gene": "CENPA"
+  },
+  {
+   "probe": "210809_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.06599897434560789,
+   "gene": "POSTN"
+  },
+  {
+   "probe": "200795_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.06592071023595893,
+   "gene": "SPARCL1"
+  },
+  {
+   "probe": "209408_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.06583433607993353,
+   "gene": "KIF2C"
+  },
+  {
+   "probe": "209642_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.06539783882181995,
+   "gene": "BUB1"
+  },
+  {
+   "probe": "202283_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.0625058436903988,
+   "gene": "SERPINF1"
+  },
+  {
+   "probe": "219918_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.061847194644786295,
+   "gene": "ASPM"
+  },
+  {
+   "probe": "211519_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.06152334903691842,
+   "gene": "KIF2C"
+  },
+  {
+   "probe": "209464_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.060832294647632755,
+   "gene": "AURKB"
+  },
+  {
+   "probe": "204822_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.05963289596932487,
+   "gene": "TTK"
+  },
+  {
+   "probe": "202705_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.05918345722584676,
+   "gene": "CCNB2"
+  },
+  {
+   "probe": "218542_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.05840724095852659,
+   "gene": "CEP55"
+  },
+  {
+   "probe": "233388_at",
+   "frequency": 0.99,
+   "mean_abs_coef": 0.18513235620831747,
+   "gene": ""
+  },
+  {
+   "probe": "223229_at",
+   "frequency": 0.99,
+   "mean_abs_coef": 0.10905090662206617,
+   "gene": "UBE2T"
+  },
+  {
+   "probe": "202112_at",
+   "frequency": 0.98,
+   "mean_abs_coef": 0.10918242080011731,
+   "gene": "VWF"
+  },
+  {
+   "probe": "215269_at",
+   "frequency": 0.98,
+   "mean_abs_coef": 0.07609627537643614,
+   "gene": "TRAPPC10"
+  },
+  {
+   "probe": "222371_at",
+   "frequency": 0.98,
+   "mean_abs_coef": 0.06939525221028058,
+   "gene": ""
+  },
+  {
+   "probe": "204162_at",
+   "frequency": 0.98,
+   "mean_abs_coef": 0.056876907415401114,
+   "gene": "NDC80"
+  },
+  {
+   "probe": "202870_s_at",
+   "frequency": 0.98,
+   "mean_abs_coef": 0.05319237870053417,
+   "gene": "CDC20"
+  },
+  {
+   "probe": "223343_at",
+   "frequency": 0.97,
+   "mean_abs_coef": 0.1862527369479022,
+   "gene": "MS4A7"
+  },
+  {
+   "probe": "225191_at",
+   "frequency": 0.97,
+   "mean_abs_coef": 0.06947923480794214,
+   "gene": "CIRBP"
+  },
+  {
+   "probe": "213089_at",
+   "frequency": 0.96,
+   "mean_abs_coef": 0.07356976357495461,
+   "gene": ""
+  },
+  {
+   "probe": "218663_at",
+   "frequency": 0.96,
+   "mean_abs_coef": 0.05968058738456452,
+   "gene": "NCAPG"
+  },
+  {
+   "probe": "202404_s_at",
+   "frequency": 0.95,
+   "mean_abs_coef": 0.06903308523572103,
+   "gene": "COL1A2"
+  },
+  {
+   "probe": "1552509_a_at",
+   "frequency": 0.94,
+   "mean_abs_coef": 0.2298596853271048,
+   "gene": "CD300LG"
+  },
+  {
+   "probe": "201721_s_at",
+   "frequency": 0.94,
+   "mean_abs_coef": 0.06917616613933503,
+   "gene": "LAPTM5"
+  },
+  {
+   "probe": "218726_at",
+   "frequency": 0.94,
+   "mean_abs_coef": 0.053328143967808016,
+   "gene": "HJURP"
+  },
+  {
+   "probe": "242121_at",
+   "frequency": 0.9,
+   "mean_abs_coef": 0.06483948873923548,
+   "gene": ""
+  },
+  {
+   "probe": "203764_at",
+   "frequency": 0.9,
+   "mean_abs_coef": 0.0585891358042557,
+   "gene": "DLGAP5"
+  },
+  {
+   "probe": "232889_at",
+   "frequency": 0.89,
+   "mean_abs_coef": 0.06278347246942698,
+   "gene": ""
+  },
+  {
+   "probe": "204122_at",
+   "frequency": 0.88,
+   "mean_abs_coef": 0.06619013820919019,
+   "gene": "TYROBP"
+  },
+  {
+   "probe": "227576_at",
+   "frequency": 0.88,
+   "mean_abs_coef": 0.0620370515117635,
+   "gene": ""
+  },
+  {
+   "probe": "202779_s_at",
+   "frequency": 0.85,
+   "mean_abs_coef": 0.11729957735090588,
+   "gene": "UBE2S"
+  },
+  {
+   "probe": "215221_at",
+   "frequency": 0.84,
+   "mean_abs_coef": 0.1217587645273643,
+   "gene": ""
+  },
+  {
+   "probe": "1558448_a_at",
+   "frequency": 0.83,
+   "mean_abs_coef": 0.15469430169282347,
+   "gene": ""
+  },
+  {
+   "probe": "236641_at",
+   "frequency": 0.83,
+   "mean_abs_coef": 0.07726409105889255,
+   "gene": "KIF14"
+  },
+  {
+   "probe": "202954_at",
+   "frequency": 0.82,
+   "mean_abs_coef": 0.09351819300160209,
+   "gene": "UBE2C"
+  },
+  {
+   "probe": "213975_s_at",
+   "frequency": 0.82,
+   "mean_abs_coef": 0.06740161929919869,
+   "gene": "LYZ"
+  },
+  {
+   "probe": "210930_s_at",
+   "frequency": 0.81,
+   "mean_abs_coef": 0.33637453793374694,
+   "gene": "ERBB2"
+  },
+  {
+   "probe": "55616_at",
+   "frequency": 0.8,
+   "mean_abs_coef": 0.19541317390112,
+   "gene": "PGAP3"
+  },
+  {
+   "probe": "226192_at",
+   "frequency": 0.8,
+   "mean_abs_coef": 0.1262990085204053,
+   "gene": "AR"
+  },
+  {
+   "probe": "203554_x_at",
+   "frequency": 0.8,
+   "mean_abs_coef": 0.06861497091903332,
+   "gene": "PTTG1"
+  }
+ ],
+ "Renal_GSE53757": [
+  {
+   "probe": "210095_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.12610314564186295,
+   "gene": "IGFBP3"
+  },
+  {
+   "probe": "212143_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.12545091936252675,
+   "gene": "IGFBP3"
+  },
+  {
+   "probe": "219232_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.11462934159257773,
+   "gene": "EGLN3"
+  },
+  {
+   "probe": "218507_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.11311550825532089,
+   "gene": "HILPDA"
+  },
+  {
+   "probe": "1554452_a_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.11106705262811617,
+   "gene": "HILPDA"
+  },
+  {
+   "probe": "231007_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.1090352587300795,
+   "gene": ""
+  },
+  {
+   "probe": "226452_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.09983298510694746,
+   "gene": "PDK1"
+  },
+  {
+   "probe": "222847_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.09965111618208272,
+   "gene": "EGLN3"
+  },
+  {
+   "probe": "219888_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.09265304664088647,
+   "gene": "SPAG4"
+  },
+  {
+   "probe": "230836_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.09091305914177246,
+   "gene": "ST8SIA4"
+  },
+  {
+   "probe": "1557776_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.08675029563857077,
+   "gene": "ZPLD2P"
+  },
+  {
+   "probe": "202934_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.08542752017571294,
+   "gene": "HK2"
+  },
+  {
+   "probe": "209220_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.08066431326477362,
+   "gene": "GPC3"
+  },
+  {
+   "probe": "201037_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.07676640261998711,
+   "gene": "PFKP"
+  },
+  {
+   "probe": "209474_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.07553125045357423,
+   "gene": "ENTPD1"
+  },
+  {
+   "probe": "202856_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.07542444349266118,
+   "gene": "SLC16A3"
+  },
+  {
+   "probe": "202238_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.07465111651527642,
+   "gene": "NNMT"
+  },
+  {
+   "probe": "205199_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.07023433221448652,
+   "gene": "CA9"
+  },
+  {
+   "probe": "202855_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.0695542314238566,
+   "gene": "SLC16A3"
+  },
+  {
+   "probe": "218484_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.06879223349826286,
+   "gene": "COXFA4L2"
+  },
+  {
+   "probe": "231058_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.06625960383834804,
+   "gene": "FXYD4"
+  },
+  {
+   "probe": "221009_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.06619665867383334,
+   "gene": "ANGPTL4"
+  },
+  {
+   "probe": "201313_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.06602658123123079,
+   "gene": "ENO2"
+  },
+  {
+   "probe": "223333_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.06505946199389881,
+   "gene": "ANGPTL4"
+  },
+  {
+   "probe": "223610_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.0612606863638533,
+   "gene": "SEMA5B"
+  },
+  {
+   "probe": "205911_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.05611974064723883,
+   "gene": "PTH1R"
+  },
+  {
+   "probe": "204900_x_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.05580152086864766,
+   "gene": "SAP30"
+  },
+  {
+   "probe": "236180_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.05574711686799121,
+   "gene": ""
+  },
+  {
+   "probe": "214451_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.05121086561405857,
+   "gene": "TFAP2B"
+  },
+  {
+   "probe": "220424_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.04899154390419402,
+   "gene": "NPHS2"
+  },
+  {
+   "probe": "206026_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.04873708632463883,
+   "gene": "TNFAIP6"
+  },
+  {
+   "probe": "230030_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.04845446737509545,
+   "gene": "HS6ST2"
+  },
+  {
+   "probe": "213992_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.047634635126283825,
+   "gene": "COL4A6"
+  },
+  {
+   "probe": "203409_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.0476281360331335,
+   "gene": "DDB2"
+  },
+  {
+   "probe": "239006_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.04678512750270732,
+   "gene": "SLC26A7"
+  },
+  {
+   "probe": "231068_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.04604609271734378,
+   "gene": "SLC47A2"
+  },
+  {
+   "probe": "1552767_a_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.0450301342726311,
+   "gene": "HS6ST2"
+  },
+  {
+   "probe": "205985_x_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.044798837049617735,
+   "gene": "CLCNKB"
+  },
+  {
+   "probe": "207047_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.04316016742720584,
+   "gene": "CLCNKA"
+  },
+  {
+   "probe": "229916_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.043026402376715206,
+   "gene": "ENPP6"
+  },
+  {
+   "probe": "228581_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.042621302733454464,
+   "gene": "KCNJ10"
+  },
+  {
+   "probe": "210402_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.04197238947617406,
+   "gene": "KCNJ1"
+  },
+  {
+   "probe": "236044_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.04192585347647701,
+   "gene": "PLPP4"
+  },
+  {
+   "probe": "206054_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.040963139587725995,
+   "gene": "KNG1"
+  },
+  {
+   "probe": "228740_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.0406568216268555,
+   "gene": ""
+  },
+  {
+   "probe": "206457_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.03950526839084685,
+   "gene": "DIO1"
+  },
+  {
+   "probe": "206226_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.03816450925633569,
+   "gene": "HRG"
+  },
+  {
+   "probe": "220281_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.037949004083511734,
+   "gene": "SLC12A1"
+  },
+  {
+   "probe": "217512_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.03786466922978895,
+   "gene": "KNG1"
+  },
+  {
+   "probe": "219732_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.037720432521393975,
+   "gene": "PLPPR1"
+  },
+  {
+   "probe": "210403_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.03737036975528048,
+   "gene": "KCNJ1"
+  },
+  {
+   "probe": "1554748_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.036845256752993265,
+   "gene": "CLCNKB"
+  },
+  {
+   "probe": "236225_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.0365562717658358,
+   "gene": "GGT6"
+  },
+  {
+   "probe": "213967_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.035345473679032534,
+   "gene": "RALYL"
+  },
+  {
+   "probe": "217874_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.03523527602548797,
+   "gene": "SUCLG1"
+  },
+  {
+   "probe": "214053_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.0348882134809268,
+   "gene": "ERBB4"
+  },
+  {
+   "probe": "206716_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.033731965090975986,
+   "gene": "UMOD"
+  },
+  {
+   "probe": "206484_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.03172466846952954,
+   "gene": "XPNPEP2"
+  },
+  {
+   "probe": "243562_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.03150391742577184,
+   "gene": "KNG1"
+  },
+  {
+   "probe": "209443_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.026663997255641343,
+   "gene": "SERPINA5"
+  },
+  {
+   "probe": "236630_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.026061178391257683,
+   "gene": "AQP2"
+  },
+  {
+   "probe": "236646_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.021649495020005863,
+   "gene": "TMEM52B"
+  },
+  {
+   "probe": "205626_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.021420971760784894,
+   "gene": "CALB1"
+  },
+  {
+   "probe": "205625_s_at",
+   "frequency": 1.0,
+   "mean_abs_coef": 0.020512561752731924,
+   "gene": "CALB1"
+  },
+  {
+   "probe": "59625_at",
+   "frequency": 0.97,
+   "mean_abs_coef": 0.05247814247645109,
+   "gene": "NOL3"
+  },
+  {
+   "probe": "220197_at",
+   "frequency": 0.97,
+   "mean_abs_coef": 0.037388616267065196,
+   "gene": "ATP6V0A4"
+  },
+  {
+   "probe": "230710_at",
+   "frequency": 0.95,
+   "mean_abs_coef": 0.0780833650002592,
+   "gene": "MIR210HG"
+  },
+  {
+   "probe": "223704_s_at",
+   "frequency": 0.95,
+   "mean_abs_coef": 0.04831188643420652,
+   "gene": "DMRT2"
+  },
+  {
+   "probe": "212510_at",
+   "frequency": 0.95,
+   "mean_abs_coef": 0.04710816827748442,
+   "gene": "GPD1L"
+  },
+  {
+   "probe": "204393_s_at",
+   "frequency": 0.95,
+   "mean_abs_coef": 0.03644537476397937,
+   "gene": "ACP3"
+  },
+  {
+   "probe": "239593_at",
+   "frequency": 0.95,
+   "mean_abs_coef": 0.031943801340644354,
+   "gene": "TMEM213"
+  },
+  {
+   "probe": "214598_at",
+   "frequency": 0.95,
+   "mean_abs_coef": 0.02632569756360717,
+   "gene": "CLDN8"
+  },
+  {
+   "probe": "202740_at",
+   "frequency": 0.94,
+   "mean_abs_coef": 0.04438415320352478,
+   "gene": "ABHD14A-ACY1"
+  },
+  {
+   "probe": "227450_at",
+   "frequency": 0.94,
+   "mean_abs_coef": 0.04341407484009211,
+   "gene": "ERP27"
+  },
+  {
+   "probe": "227295_at",
+   "frequency": 0.92,
+   "mean_abs_coef": 0.07124815930517063,
+   "gene": "IKBIP"
+  },
+  {
+   "probe": "240183_at",
+   "frequency": 0.92,
+   "mean_abs_coef": 0.02623823627952794,
+   "gene": "TMEM213"
+  },
+  {
+   "probe": "226348_at",
+   "frequency": 0.91,
+   "mean_abs_coef": 0.059701216788093536,
+   "gene": "POFUT4"
+  },
+  {
+   "probe": "229740_at",
+   "frequency": 0.91,
+   "mean_abs_coef": 0.04013348214556987,
+   "gene": "SMIM5"
+  },
+  {
+   "probe": "242943_at",
+   "frequency": 0.9,
+   "mean_abs_coef": 0.10557818451527722,
+   "gene": "ST8SIA4"
+  },
+  {
+   "probe": "205244_s_at",
+   "frequency": 0.9,
+   "mean_abs_coef": 0.04078499028887202,
+   "gene": "SLC13A3"
+  },
+  {
+   "probe": "221566_s_at",
+   "frequency": 0.88,
+   "mean_abs_coef": 0.04801046974658473,
+   "gene": "NOL3"
+  },
+  {
+   "probe": "206025_s_at",
+   "frequency": 0.87,
+   "mean_abs_coef": 0.043701526272481854,
+   "gene": "TNFAIP6"
+  },
+  {
+   "probe": "202037_s_at",
+   "frequency": 0.86,
+   "mean_abs_coef": 0.03651672914301352,
+   "gene": "SFRP1"
+  },
+  {
+   "probe": "238248_at",
+   "frequency": 0.86,
+   "mean_abs_coef": 0.03627211442761271,
+   "gene": ""
+  },
+  {
+   "probe": "1558290_a_at",
+   "frequency": 0.85,
+   "mean_abs_coef": 0.064573373855372,
+   "gene": "PVT1"
+  },
+  {
+   "probe": "236150_at",
+   "frequency": 0.85,
+   "mean_abs_coef": 0.04770583990320176,
+   "gene": "HYKK"
+  },
+  {
+   "probe": "225414_at",
+   "frequency": 0.84,
+   "mean_abs_coef": 0.04515109308452641,
+   "gene": "RNF149"
+  },
+  {
+   "probe": "239132_at",
+   "frequency": 0.81,
+   "mean_abs_coef": 0.062457194573179296,
+   "gene": "NOS1"
+  }
+ ]
+}

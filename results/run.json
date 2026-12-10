@@ -1,0 +1,62 @@
+{
+ "finished_at": "2026-12-10T11:15:35+00:00",
+ "commands": [
+  "all"
+ ],
+ "seconds": 873.0,
+ "gexml": "0.1.0",
+ "git": {
+  "commit": "19fcf9ad75596dd77f6fd703efa92961691bef37",
+  "dirty": false
+ },
+ "python": "3.11.6",
+ "platform": "macOS-27.2.1-arm64-arm-64bit",
+ "packages": {
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "scikit-learn": "1.7.2"
+ },
+ "config_file": "configs/default.toml",
+ "config": {
+  "datasets": [
+   "Brain_GSE50161",
+   "Leukemia_GSE28497",
+   "Breast_GSE45827",
+   "Renal_GSE53757"
+  ],
+  "models": [
+   "logreg",
+   "linear_svm",
+   "random_forest",
+   "hist_gb",
+   "knn",
+   "majority"
+  ],
+  "seed": 0,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "repeats": 5,
+  "n_jobs": 2,
+  "variance_top_k": 2000,
+  "k_grid": [
+   50,
+   200,
+   1000
+  ],
+  "bootstrap": 2000,
+  "leakage_k": 50,
+  "leakage_permutations": 100,
+  "stability_k": 100,
+  "stability_resamples": 100,
+  "external": {
+   "Renal_GSE53757": "Renal_GSE66270"
+  }
+ },
+ "data_sha256": {
+  "Brain_GSE50161": "bf076778cdc8c342331472f25623d143a444e31d8b5dc3adfcc7a26316cf4e1b",
+  "Leukemia_GSE28497": "581e57fee162689b79b056e1dc9be31616a44e4419d24417cf4530ef1fa81ac0",
+  "Breast_GSE45827": "1521863366b3f64b3ba188b2607540f6bb971b5dfc8797d69df9387d9f2dc445",
+  "Renal_GSE53757": "e728d6df5391bb6162c68d6a5679cc06cb42f29faa1c8c497b5301ba9a2cd288",
+  "Renal_GSE66270": "b181b29cb0e293b205c34b38af599f126f7fb31ea18f4bac09b32c3952e5f89c"
+ }
+}

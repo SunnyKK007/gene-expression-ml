@@ -1,0 +1,326 @@
+{
+ "Renal_GSE53757": {
+  "threshold": 0.2,
+  "flagged": 12,
+  "geo_corrections": 18,
+  "flagged_and_confirmed_by_geo": 12,
+  "precision": 1.0,
+  "recall": 0.6666666666666666,
+  "samples": [
+   {
+    "sample": "93",
+    "cumida_label": "ccRCC",
+    "suggested": "normal",
+    "p_cumida_label": 0.095,
+    "geo_label": "normal",
+    "excluded": 0
+   },
+   {
+    "sample": "95",
+    "cumida_label": "ccRCC",
+    "suggested": "normal",
+    "p_cumida_label": 0.029,
+    "geo_label": "normal",
+    "excluded": 0
+   },
+   {
+    "sample": "101",
+    "cumida_label": "ccRCC",
+    "suggested": "normal",
+    "p_cumida_label": 0.065,
+    "geo_label": "normal",
+    "excluded": 0
+   },
+   {
+    "sample": "103",
+    "cumida_label": "ccRCC",
+    "suggested": "normal",
+    "p_cumida_label": 0.075,
+    "geo_label": "normal",
+    "excluded": 0
+   },
+   {
+    "sample": "105",
+    "cumida_label": "ccRCC",
+    "suggested": "normal",
+    "p_cumida_label": 0.195,
+    "geo_label": "normal",
+    "excluded": 0
+   },
+   {
+    "sample": "107",
+    "cumida_label": "ccRCC",
+    "suggested": "normal",
+    "p_cumida_label": 0.1,
+    "geo_label": "normal",
+    "excluded": 0
+   },
+   {
+    "sample": "205",
+    "cumida_label": "ccRCC",
+    "suggested": "normal",
+    "p_cumida_label": 0.038,
+    "geo_label": "ccRCC",
+    "excluded": 1
+   },
+   {
+    "sample": "96",
+    "cumida_label": "normal",
+    "suggested": "ccRCC",
+    "p_cumida_label": 0.104,
+    "geo_label": "ccRCC",
+    "excluded": 0
+   },
+   {
+    "sample": "98",
+    "cumida_label": "normal",
+    "suggested": "ccRCC",
+    "p_cumida_label": 0.132,
+    "geo_label": "ccRCC",
+    "excluded": 0
+   },
+   {
+    "sample": "102",
+    "cumida_label": "normal",
+    "suggested": "ccRCC",
+    "p_cumida_label": 0.167,
+    "geo_label": "ccRCC",
+    "excluded": 0
+   },
+   {
+    "sample": "104",
+    "cumida_label": "normal",
+    "suggested": "ccRCC",
+    "p_cumida_label": 0.144,
+    "geo_label": "ccRCC",
+    "excluded": 0
+   },
+   {
+    "sample": "204",
+    "cumida_label": "normal",
+    "suggested": "ccRCC",
+    "p_cumida_label": 0.11,
+    "geo_label": "normal",
+    "excluded": 1
+   }
+  ]
+ },
+ "Leukemia_GSE28497": {
+  "threshold": 0.2,
+  "flagged": 26,
+  "geo_corrections": 19,
+  "flagged_and_confirmed_by_geo": 2,
+  "precision": 0.07692307692307693,
+  "recall": 0.10526315789473684,
+  "samples": [
+   {
+    "sample": "GSM705476.CEL.gz",
+    "cumida_label": "B-other",
+    "suggested": "Hyperdiploid",
+    "p_cumida_label": 0.079,
+    "geo_label": "Ph+ (BCR-ABL1)",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705649.CEL.gz",
+    "cumida_label": "B-other",
+    "suggested": "Hyperdiploid",
+    "p_cumida_label": 0.132,
+    "geo_label": "B-other",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705655.CEL.gz",
+    "cumida_label": "B-other",
+    "suggested": "Hypodiploid",
+    "p_cumida_label": 0.076,
+    "geo_label": "B-other",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705657.CEL.gz",
+    "cumida_label": "B-other",
+    "suggested": "T-ALL",
+    "p_cumida_label": 0.059,
+    "geo_label": "B-other",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705715.CEL.gz",
+    "cumida_label": "B-other",
+    "suggested": "Hyperdiploid",
+    "p_cumida_label": 0.137,
+    "geo_label": "B-other",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705717.CEL.gz",
+    "cumida_label": "B-other",
+    "suggested": "ETV6-RUNX1",
+    "p_cumida_label": 0.174,
+    "geo_label": "B-other",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705789.CEL.gz",
+    "cumida_label": "B-other",
+    "suggested": "ETV6-RUNX1",
+    "p_cumida_label": 0.078,
+    "geo_label": "B-other",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705820.CEL.gz",
+    "cumida_label": "B-other",
+    "suggested": "Hyperdiploid",
+    "p_cumida_label": 0.034,
+    "geo_label": "B-other",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705831.CEL.gz",
+    "cumida_label": "B-other",
+    "suggested": "Hypodiploid",
+    "p_cumida_label": 0.122,
+    "geo_label": "B-other",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705841.CEL.gz",
+    "cumida_label": "B-other",
+    "suggested": "Hypodiploid",
+    "p_cumida_label": 0.08,
+    "geo_label": "B-other",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705845.CEL.gz",
+    "cumida_label": "B-other",
+    "suggested": "ETV6-RUNX1",
+    "p_cumida_label": 0.024,
+    "geo_label": "B-other",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705548.CEL.gz",
+    "cumida_label": "Hyperdiploid",
+    "suggested": "B-other",
+    "p_cumida_label": 0.175,
+    "geo_label": "Hyperdiploid",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705553.CEL.gz",
+    "cumida_label": "Hyperdiploid",
+    "suggested": "Hypodiploid",
+    "p_cumida_label": 0.156,
+    "geo_label": "Hyperdiploid",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705626.CEL.gz",
+    "cumida_label": "Hyperdiploid",
+    "suggested": "B-other",
+    "p_cumida_label": 0.012,
+    "geo_label": "Hyperdiploid",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705641.CEL.gz",
+    "cumida_label": "Hyperdiploid",
+    "suggested": "Hypodiploid",
+    "p_cumida_label": 0.066,
+    "geo_label": "Hyperdiploid",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705656.CEL.gz",
+    "cumida_label": "Hypodiploid",
+    "suggested": "B-other",
+    "p_cumida_label": 0.094,
+    "geo_label": "Hypodiploid",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705666.CEL.gz",
+    "cumida_label": "Hypodiploid",
+    "suggested": "B-other",
+    "p_cumida_label": 0.124,
+    "geo_label": "Hypodiploid",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705676.CEL.gz",
+    "cumida_label": "Hypodiploid",
+    "suggested": "B-other",
+    "p_cumida_label": 0.116,
+    "geo_label": "Hypodiploid",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705682.CEL.gz",
+    "cumida_label": "Hypodiploid",
+    "suggested": "B-other",
+    "p_cumida_label": 0.197,
+    "geo_label": "Hypodiploid",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705683.CEL.gz",
+    "cumida_label": "Hypodiploid",
+    "suggested": "B-other",
+    "p_cumida_label": 0.13,
+    "geo_label": "Hypodiploid",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705718.CEL.gz",
+    "cumida_label": "Hypodiploid",
+    "suggested": "Hyperdiploid",
+    "p_cumida_label": 0.135,
+    "geo_label": "Hypodiploid",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705763.CEL.gz",
+    "cumida_label": "Hypodiploid",
+    "suggested": "B-other",
+    "p_cumida_label": 0.078,
+    "geo_label": "Hypodiploid",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705764.CEL.gz",
+    "cumida_label": "Hypodiploid",
+    "suggested": "B-other",
+    "p_cumida_label": 0.066,
+    "geo_label": "Hypodiploid",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705819.CEL.gz",
+    "cumida_label": "Hypodiploid",
+    "suggested": "B-other",
+    "p_cumida_label": 0.116,
+    "geo_label": "Hypodiploid",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM705981.CEL.gz",
+    "cumida_label": "Hypodiploid",
+    "suggested": "ETV6-RUNX1",
+    "p_cumida_label": 0.005,
+    "geo_label": "ETV6-RUNX1",
+    "excluded": 0
+   },
+   {
+    "sample": "GSM706003.CEL.gz",
+    "cumida_label": "ETV6-RUNX1",
+    "suggested": "Hypodiploid",
+    "p_cumida_label": 0.162,
+    "geo_label": "ETV6-RUNX1",
+    "excluded": 0
+   }
+  ]
+ }
+}

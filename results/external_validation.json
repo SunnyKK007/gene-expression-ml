@@ -1,0 +1,73 @@
+{
+ "Renal_GSE53757->Renal_GSE66270": {
+  "train": "Renal_GSE53757",
+  "test": "Renal_GSE66270",
+  "model": "logreg",
+  "n_train": 141,
+  "n_test": 28,
+  "none": {
+   "accuracy": 1.0,
+   "balanced_accuracy": 1.0,
+   "macro_f1": 1.0,
+   "auc_ovr": 1.0,
+   "brier": 9.732784321998782e-05,
+   "ece": 0.005818667680118961,
+   "ci95_balanced_accuracy": [
+    1.0,
+    1.0
+   ],
+   "best_params": {
+    "clf__C": 0.01,
+    "select__k": 1000
+   },
+   "confusion": {
+    "labels": [
+     "ccRCC",
+     "normal"
+    ],
+    "matrix": [
+     [
+      14,
+      0
+     ],
+     [
+      0,
+      14
+     ]
+    ]
+   }
+  },
+  "per_study_z": {
+   "accuracy": 1.0,
+   "balanced_accuracy": 1.0,
+   "macro_f1": 1.0,
+   "auc_ovr": 1.0,
+   "brier": 0.005161324747846817,
+   "ece": 0.04875755103635426,
+   "ci95_balanced_accuracy": [
+    1.0,
+    1.0
+   ],
+   "best_params": {
+    "clf__C": 0.01,
+    "select__k": 50
+   },
+   "confusion": {
+    "labels": [
+     "ccRCC",
+     "normal"
+    ],
+    "matrix": [
+     [
+      14,
+      0
+     ],
+     [
+      0,
+      14
+     ]
+    ]
+   }
+  }
+ }
+}

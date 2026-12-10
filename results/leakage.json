@@ -1,0 +1,74 @@
+{
+ "Brain_GSE50161": {
+  "k": 50,
+  "chance": 0.2,
+  "real_labels": {
+   "leaky": 0.8962256839494691,
+   "proper": 0.8962256839494691
+  },
+  "shuffled_mean": {
+   "leaky": 0.33381692748853875,
+   "proper": 0.19316961589135503
+  },
+  "shuffled_p95": {
+   "leaky": 0.4041819552996024,
+   "proper": 0.2434732232814074
+  },
+  "p_value_proper": 0.009900990099009901,
+  "n_permutations": 100
+ },
+ "Leukemia_GSE28497": {
+  "k": 50,
+  "chance": 0.125,
+  "real_labels": {
+   "leaky": 0.7338560129795797,
+   "proper": 0.7336598422325615
+  },
+  "shuffled_mean": {
+   "leaky": 0.21055862625717126,
+   "proper": 0.12102369076482673
+  },
+  "shuffled_p95": {
+   "leaky": 0.25017523922340723,
+   "proper": 0.15186403961516123
+  },
+  "p_value_proper": 0.009900990099009901,
+  "n_permutations": 100
+ },
+ "Breast_GSE45827": {
+  "k": 50,
+  "chance": 0.16666666666666666,
+  "real_labels": {
+   "leaky": 0.9495200715553952,
+   "proper": 0.9082502302855541
+  },
+  "shuffled_mean": {
+   "leaky": 0.3399396384850549,
+   "proper": 0.15931083877341234
+  },
+  "shuffled_p95": {
+   "leaky": 0.40178611478233006,
+   "proper": 0.20045055869277903
+  },
+  "p_value_proper": 0.009900990099009901,
+  "n_permutations": 100
+ },
+ "Renal_GSE53757": {
+  "k": 50,
+  "chance": 0.5,
+  "real_labels": {
+   "leaky": 0.9928571428571429,
+   "proper": 0.9857142857142858
+  },
+  "shuffled_mean": {
+   "leaky": 0.6437082494969819,
+   "proper": 0.49708048289738416
+  },
+  "shuffled_p95": {
+   "leaky": 0.7095120724346077,
+   "proper": 0.5893209255533198
+  },
+  "p_value_proper": 0.009900990099009901,
+  "n_permutations": 100
+ }
+}
