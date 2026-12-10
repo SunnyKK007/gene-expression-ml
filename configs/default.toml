@@ -1,0 +1,25 @@
+# Experiment settings. Every run copies this file into results/run.json.
+
+[experiment]
+datasets = ["Brain_GSE50161", "Leukemia_GSE28497", "Breast_GSE45827", "Renal_GSE53757"]
+models = ["logreg", "linear_svm", "random_forest", "hist_gb", "knn", "majority"]
+seed = 0
+n_jobs = 2
+
+[cv]
+outer_folds = 5        # outer loop: honest performance estimate
+inner_folds = 3        # inner loop: hyper-parameter search on the outer training fold
+repeats = 5            # repeat the whole nested CV with different shuffles
+variance_top_k = 2000  # unsupervised variance filter, fitted inside each training fold
+k_grid = [50, 200, 1000]  # number of genes kept by the ANOVA F-test (tuned)
+
+[analysis]
+bootstrap = 2000            # resamples for test-sample confidence intervals
+leakage_k = 50              # genes used in the leakage experiment
+leakage_permutations = 100  # shuffled-label runs per dataset
+stability_k = 100           # genes per resample for the stability signature
+stability_resamples = 100   # stratified 80% subsamples
+
+# Train on the key dataset, test on an independent cohort of the same cancer type.
+[external_validation]
+Renal_GSE53757 = "Renal_GSE66270"

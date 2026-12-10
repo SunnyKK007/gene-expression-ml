@@ -1,0 +1,145 @@
+gsm	title	tissue	tumor_stage
+GSM1300062	102T	clear cell renal cell carcinoma	stage 1
+GSM1300063	103N	normal kidney	
+GSM1300064	104T	clear cell renal cell carcinoma	stage 1
+GSM1300065	105N	normal kidney	
+GSM1300066	106T	clear cell renal cell carcinoma	stage 1
+GSM1300067	107N	normal kidney	
+GSM1300068	108T	clear cell renal cell carcinoma	stage 1
+GSM1300069	109N	normal kidney	
+GSM1300070	110T	clear cell renal cell carcinoma	stage 1
+GSM1300071	111N	normal kidney	
+GSM1300072	112T	clear cell renal cell carcinoma	stage 1
+GSM1300073	113N	normal kidney	
+GSM1300074	114T	clear cell renal cell carcinoma	stage 1
+GSM1300075	115N	normal kidney	
+GSM1300076	116T	clear cell renal cell carcinoma	stage 1
+GSM1300077	117N	normal kidney	
+GSM1300078	120T	clear cell renal cell carcinoma	stage 1
+GSM1300079	121N	normal kidney	
+GSM1300080	122T	clear cell renal cell carcinoma	stage 1
+GSM1300081	123N	normal kidney	
+GSM1300082	124T	clear cell renal cell carcinoma	stage 1
+GSM1300083	125N	normal kidney	
+GSM1300084	128T	clear cell renal cell carcinoma	stage 1
+GSM1300085	129N	normal kidney	
+GSM1300086	130T	clear cell renal cell carcinoma	stage 1
+GSM1300087	131N	normal kidney	
+GSM1300088	136T	clear cell renal cell carcinoma	stage 1
+GSM1300089	137N	normal kidney	
+GSM1300090	138T	clear cell renal cell carcinoma	stage 1
+GSM1300091	139N	normal kidney	
+GSM1300092	140T	clear cell renal cell carcinoma	stage 1
+GSM1300093	141N	normal kidney	
+GSM1300094	146T	clear cell renal cell carcinoma	stage 1
+GSM1300095	147N	normal kidney	
+GSM1300096	150T	clear cell renal cell carcinoma	stage 1
+GSM1300097	151N	normal kidney	
+GSM1300098	152T	clear cell renal cell carcinoma	stage 1
+GSM1300099	153N	normal kidney	
+GSM1300100	154T	clear cell renal cell carcinoma	stage 1
+GSM1300101	155N	normal kidney	
+GSM1300102	156T	clear cell renal cell carcinoma	stage 1
+GSM1300103	157N	normal kidney	
+GSM1300104	158T	clear cell renal cell carcinoma	stage 1
+GSM1300105	159N	normal kidney	
+GSM1300106	160T	clear cell renal cell carcinoma	stage 1
+GSM1300107	161N	normal kidney	
+GSM1300108	162T	clear cell renal cell carcinoma	stage 1
+GSM1300109	163N	normal kidney	
+GSM1300110	200T	clear cell renal cell carcinoma	stage 2
+GSM1300111	201N	normal kidney	
+GSM1300112	202T	clear cell renal cell carcinoma	stage 2
+GSM1300113	203N	normal kidney	
+GSM1300114	204T	clear cell renal cell carcinoma	stage 2
+GSM1300115	205N	normal kidney	
+GSM1300116	206T	clear cell renal cell carcinoma	stage 2
+GSM1300117	207N	normal kidney	
+GSM1300118	208T	clear cell renal cell carcinoma	stage 2
+GSM1300119	209N	normal kidney	
+GSM1300120	210T	clear cell renal cell carcinoma	stage 2
+GSM1300121	211N	normal kidney	
+GSM1300122	216T	clear cell renal cell carcinoma	stage 2
+GSM1300123	217N	normal kidney	
+GSM1300124	218T	clear cell renal cell carcinoma	stage 2
+GSM1300125	219N	normal kidney	
+GSM1300126	220T	clear cell renal cell carcinoma	stage 2
+GSM1300127	221N	normal kidney	
+GSM1300128	222T	clear cell renal cell carcinoma	stage 2
+GSM1300129	223N	normal kidney	
+GSM1300130	224T	clear cell renal cell carcinoma	stage 2
+GSM1300131	225N	normal kidney	
+GSM1300132	226T	clear cell renal cell carcinoma	stage 2
+GSM1300133	227N	normal kidney	
+GSM1300134	228T	clear cell renal cell carcinoma	stage 2
+GSM1300135	229N	normal kidney	
+GSM1300136	230T	clear cell renal cell carcinoma	stage 2
+GSM1300137	231N	normal kidney	
+GSM1300138	232T	clear cell renal cell carcinoma	stage 2
+GSM1300139	233N	normal kidney	
+GSM1300140	HRE92N	normal kidney	
+GSM1300141	HRE93T	clear cell renal cell carcinoma	stage 2
+GSM1300142	HRE114N	normal kidney	
+GSM1300143	HRE115T	clear cell renal cell carcinoma	stage 2
+GSM1300144	HRE148N	normal kidney	
+GSM1300145	HRE149T	clear cell renal cell carcinoma	stage 2
+GSM1300146	HRE221N	normal kidney	
+GSM1300147	HRE222T	clear cell renal cell carcinoma	stage 2
+GSM1300148	306T	clear cell renal cell carcinoma	stage 3
+GSM1300149	307N	normal kidney	
+GSM1300150	318T	clear cell renal cell carcinoma	stage 3
+GSM1300151	319N	normal kidney	
+GSM1300152	322T	clear cell renal cell carcinoma	stage 3
+GSM1300153	323N	normal kidney	
+GSM1300154	324T	clear cell renal cell carcinoma	stage 3
+GSM1300155	325N	normal kidney	
+GSM1300156	332T	clear cell renal cell carcinoma	stage 3
+GSM1300157	333N	normal kidney	
+GSM1300158	336T	clear cell renal cell carcinoma	stage 3
+GSM1300159	337N	normal kidney	
+GSM1300160	340T	clear cell renal cell carcinoma	stage 3
+GSM1300161	341N	normal kidney	
+GSM1300162	342T	clear cell renal cell carcinoma	stage 3
+GSM1300163	343N	normal kidney	
+GSM1300164	344T	clear cell renal cell carcinoma	stage 3
+GSM1300165	345N	normal kidney	
+GSM1300166	346T	clear cell renal cell carcinoma	stage 3
+GSM1300167	347N	normal kidney	
+GSM1300168	348T	clear cell renal cell carcinoma	stage 3
+GSM1300169	349N	normal kidney	
+GSM1300170	354T	clear cell renal cell carcinoma	stage 3
+GSM1300171	355N	normal kidney	
+GSM1300172	356T	clear cell renal cell carcinoma	stage 3
+GSM1300173	357N	normal kidney	
+GSM1300174	358T	clear cell renal cell carcinoma	stage 3
+GSM1300175	359N	normal kidney	
+GSM1300176	408T	clear cell renal cell carcinoma	stage 4
+GSM1300177	409N	normal kidney	
+GSM1300178	410T	clear cell renal cell carcinoma	stage 4
+GSM1300179	411N	normal kidney	
+GSM1300180	412T	clear cell renal cell carcinoma	stage 4
+GSM1300181	413N	normal kidney	
+GSM1300182	414T	clear cell renal cell carcinoma	stage 4
+GSM1300183	415N	normal kidney	
+GSM1300184	430T	clear cell renal cell carcinoma	stage 4
+GSM1300185	431N	normal kidney	
+GSM1300186	432T	clear cell renal cell carcinoma	stage 4
+GSM1300187	433N	normal kidney	
+GSM1300188	438T	clear cell renal cell carcinoma	stage 4
+GSM1300189	439N	normal kidney	
+GSM1300190	HRE83N	normal kidney	
+GSM1300191	HRE 84T	clear cell renal cell carcinoma	stage 4
+GSM1300192	HRE 86N	normal kidney	
+GSM1300193	HRE 87T	clear cell renal cell carcinoma	stage 4
+GSM1300194	HRE 101N	normal kidney	
+GSM1300195	HRE 101T	clear cell renal cell carcinoma	stage 4
+GSM1300196	HRE 104N	normal kidney	
+GSM1300197	HRE 105T	clear cell renal cell carcinoma	stage 4
+GSM1300198	HRE 242N	normal kidney	
+GSM1300199	HRE 243T	clear cell renal cell carcinoma	stage 4
+GSM1300200	HKT 2N	normal kidney	
+GSM1300201	HKT 2T	clear cell renal cell carcinoma	stage 4
+GSM1300202	HKT 7N	normal kidney	
+GSM1300203	HKT 7T	clear cell renal cell carcinoma	stage 4
+GSM1300204	HKT 28N	normal kidney	
+GSM1300205	HKT 28T	clear cell renal cell carcinoma	stage 4

@@ -1,0 +1,144 @@
+sample,label,group,cumida_label,exclude,note,stage
+62,ccRCC,patient_31,ccRCC,0,,stage 1
+64,ccRCC,patient_32,ccRCC,0,,stage 1
+66,ccRCC,patient_33,ccRCC,0,,stage 1
+68,ccRCC,patient_34,ccRCC,0,,stage 1
+70,ccRCC,patient_35,ccRCC,0,,stage 1
+72,ccRCC,patient_36,ccRCC,0,,stage 1
+74,ccRCC,patient_37,ccRCC,0,,stage 1
+76,ccRCC,patient_38,ccRCC,0,,stage 1
+78,ccRCC,patient_39,ccRCC,0,,stage 1
+80,ccRCC,patient_40,ccRCC,0,,stage 1
+82,ccRCC,patient_41,ccRCC,0,,stage 1
+84,ccRCC,patient_42,ccRCC,0,,stage 1
+86,ccRCC,patient_43,ccRCC,0,,stage 1
+88,ccRCC,patient_44,ccRCC,0,,stage 1
+90,ccRCC,patient_45,ccRCC,0,,stage 1
+93,normal,patient_46,ccRCC,0,CuMiDa label shifted after dropped GSM1300092; GEO label used,
+95,normal,patient_47,ccRCC,0,CuMiDa label shifted after dropped GSM1300092; GEO label used,
+97,normal,patient_48,ccRCC,0,CuMiDa label shifted after dropped GSM1300092; GEO label used,
+99,normal,patient_49,ccRCC,0,CuMiDa label shifted after dropped GSM1300092; GEO label used,
+101,normal,patient_50,ccRCC,0,CuMiDa label shifted after dropped GSM1300092; GEO label used,
+103,normal,patient_51,ccRCC,0,CuMiDa label shifted after dropped GSM1300092; GEO label used,
+105,normal,patient_52,ccRCC,0,CuMiDa label shifted after dropped GSM1300092; GEO label used,
+107,normal,patient_53,ccRCC,0,CuMiDa label shifted after dropped GSM1300092; GEO label used,
+110,ccRCC,patient_55,ccRCC,0,,stage 2
+112,ccRCC,patient_56,ccRCC,0,,stage 2
+114,ccRCC,patient_57,ccRCC,0,,stage 2
+116,ccRCC,patient_58,ccRCC,0,,stage 2
+118,ccRCC,patient_59,ccRCC,0,,stage 2
+120,ccRCC,patient_60,ccRCC,0,,stage 2
+122,ccRCC,patient_61,ccRCC,0,,stage 2
+124,ccRCC,patient_62,ccRCC,0,,stage 2
+126,ccRCC,patient_63,ccRCC,0,,stage 2
+128,ccRCC,patient_64,ccRCC,0,,stage 2
+130,ccRCC,patient_65,ccRCC,0,,stage 2
+132,ccRCC,patient_66,ccRCC,0,,stage 2
+134,ccRCC,patient_67,ccRCC,0,,stage 2
+136,ccRCC,patient_68,ccRCC,0,,stage 2
+138,ccRCC,patient_69,ccRCC,0,,stage 2
+141,ccRCC,patient_70,ccRCC,0,,stage 2
+143,ccRCC,patient_71,ccRCC,0,,stage 2
+145,ccRCC,patient_72,ccRCC,0,,stage 2
+147,ccRCC,patient_73,ccRCC,0,,stage 2
+148,ccRCC,patient_74,ccRCC,0,,stage 3
+150,ccRCC,patient_75,ccRCC,0,,stage 3
+152,ccRCC,patient_76,ccRCC,0,,stage 3
+154,ccRCC,patient_77,ccRCC,0,,stage 3
+156,ccRCC,patient_78,ccRCC,0,,stage 3
+158,ccRCC,patient_79,ccRCC,0,,stage 3
+160,ccRCC,patient_80,ccRCC,0,,stage 3
+162,ccRCC,patient_81,ccRCC,0,,stage 3
+164,ccRCC,patient_82,ccRCC,0,,stage 3
+166,ccRCC,patient_83,ccRCC,0,,stage 3
+168,ccRCC,patient_84,ccRCC,0,,stage 3
+170,ccRCC,patient_85,ccRCC,0,,stage 3
+172,ccRCC,patient_86,ccRCC,0,,stage 3
+174,ccRCC,patient_87,ccRCC,0,,stage 3
+176,ccRCC,patient_88,ccRCC,0,,stage 4
+178,ccRCC,patient_89,ccRCC,0,,stage 4
+180,ccRCC,patient_90,ccRCC,0,,stage 4
+182,ccRCC,patient_91,ccRCC,0,,stage 4
+184,ccRCC,patient_92,ccRCC,0,,stage 4
+186,ccRCC,patient_93,ccRCC,0,,stage 4
+188,ccRCC,patient_94,ccRCC,0,,stage 4
+191,ccRCC,patient_95,ccRCC,0,,stage 4
+193,ccRCC,patient_96,ccRCC,0,,stage 4
+195,ccRCC,patient_97,ccRCC,0,,stage 4
+197,ccRCC,patient_98,ccRCC,0,,stage 4
+199,ccRCC,patient_99,ccRCC,0,,stage 4
+201,ccRCC,patient_100,ccRCC,0,,stage 4
+203,ccRCC,patient_101,ccRCC,0,,stage 4
+205,ccRCC,patient_102,ccRCC,1,suspected tumour/normal swap in GEO (pair HKT 28); excluded,stage 4
+63,normal,patient_31,normal,0,,
+65,normal,patient_32,normal,0,,
+67,normal,patient_33,normal,0,,
+69,normal,patient_34,normal,0,,
+71,normal,patient_35,normal,0,,
+73,normal,patient_36,normal,0,,
+75,normal,patient_37,normal,0,,
+77,normal,patient_38,normal,0,,
+79,normal,patient_39,normal,0,,
+81,normal,patient_40,normal,0,,
+83,normal,patient_41,normal,0,,
+85,normal,patient_42,normal,0,,
+87,normal,patient_43,normal,0,,
+89,normal,patient_44,normal,0,,
+91,normal,patient_45,normal,0,,
+94,ccRCC,patient_47,normal,0,CuMiDa label shifted after dropped GSM1300092; GEO label used,stage 1
+96,ccRCC,patient_48,normal,0,CuMiDa label shifted after dropped GSM1300092; GEO label used,stage 1
+98,ccRCC,patient_49,normal,0,CuMiDa label shifted after dropped GSM1300092; GEO label used,stage 1
+100,ccRCC,patient_50,normal,0,CuMiDa label shifted after dropped GSM1300092; GEO label used,stage 1
+102,ccRCC,patient_51,normal,0,CuMiDa label shifted after dropped GSM1300092; GEO label used,stage 1
+104,ccRCC,patient_52,normal,0,CuMiDa label shifted after dropped GSM1300092; GEO label used,stage 1
+106,ccRCC,patient_53,normal,0,CuMiDa label shifted after dropped GSM1300092; GEO label used,stage 1
+108,ccRCC,patient_54,normal,0,CuMiDa label shifted after dropped GSM1300092; GEO label used,stage 1
+109,normal,patient_54,normal,0,,
+111,normal,patient_55,normal,0,,
+113,normal,patient_56,normal,0,,
+115,normal,patient_57,normal,0,,
+117,normal,patient_58,normal,0,,
+119,normal,patient_59,normal,0,,
+121,normal,patient_60,normal,0,,
+123,normal,patient_61,normal,0,,
+125,normal,patient_62,normal,0,,
+127,normal,patient_63,normal,0,,
+129,normal,patient_64,normal,0,,
+131,normal,patient_65,normal,0,,
+133,normal,patient_66,normal,0,,
+135,normal,patient_67,normal,0,,
+137,normal,patient_68,normal,0,,
+139,normal,patient_69,normal,0,,
+140,normal,patient_70,normal,0,,
+142,normal,patient_71,normal,0,,
+144,normal,patient_72,normal,0,,
+146,normal,patient_73,normal,0,,
+149,normal,patient_74,normal,0,,
+151,normal,patient_75,normal,0,,
+153,normal,patient_76,normal,0,,
+155,normal,patient_77,normal,0,,
+157,normal,patient_78,normal,0,,
+159,normal,patient_79,normal,0,,
+161,normal,patient_80,normal,0,,
+163,normal,patient_81,normal,0,,
+165,normal,patient_82,normal,0,,
+167,normal,patient_83,normal,0,,
+169,normal,patient_84,normal,0,,
+171,normal,patient_85,normal,0,,
+173,normal,patient_86,normal,0,,
+175,normal,patient_87,normal,0,,
+177,normal,patient_88,normal,0,,
+179,normal,patient_89,normal,0,,
+181,normal,patient_90,normal,0,,
+183,normal,patient_91,normal,0,,
+185,normal,patient_92,normal,0,,
+187,normal,patient_93,normal,0,,
+189,normal,patient_94,normal,0,,
+190,normal,patient_95,normal,0,,
+192,normal,patient_96,normal,0,,
+194,normal,patient_97,normal,0,,
+196,normal,patient_98,normal,0,,
+198,normal,patient_99,normal,0,,
+200,normal,patient_100,normal,0,,
+202,normal,patient_101,normal,0,,
+204,normal,patient_102,normal,1,suspected tumour/normal swap in GEO (pair HKT 28); excluded,

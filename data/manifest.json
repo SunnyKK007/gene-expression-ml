@@ -1,0 +1,85 @@
+{
+  "Brain_GSE50161": {
+    "source": "https://sbcb.inf.ufrgs.br/data/cumida/Genes/Brain/GSE50161/Brain_GSE50161.csv",
+    "raw_sha256": "7bfa7ffb2ae09f056f114bb01d3f4cab31bd1bf00fe19c85ac455fdd6c985b2d",
+    "processed_sha256": "bf076778cdc8c342331472f25623d143a444e31d8b5dc3adfcc7a26316cf4e1b",
+    "samples": 130,
+    "probes_in_raw": 54675,
+    "probes_kept": 5000,
+    "labels_changed_from_cumida": 0,
+    "excluded": 0,
+    "classes": {
+      "ependymoma": 46,
+      "glioblastoma": 34,
+      "medulloblastoma": 22,
+      "normal": 13,
+      "pilocytic_astrocytoma": 15
+    }
+  },
+  "Leukemia_GSE28497": {
+    "source": "https://sbcb.inf.ufrgs.br/data/cumida/Genes/Leukemia/GSE28497/Leukemia_GSE28497.csv",
+    "raw_sha256": "b83ea6a3e19e62d9f06145e22775ea2f0b95f12ea6376812cba1483b355cfafb",
+    "processed_sha256": "581e57fee162689b79b056e1dc9be31616a44e4419d24417cf4530ef1fa81ac0",
+    "samples": 281,
+    "probes_in_raw": 22283,
+    "probes_kept": 5000,
+    "labels_changed_from_cumida": 19,
+    "excluded": 0,
+    "classes": {
+      "B-other": 59,
+      "ETV6-RUNX1": 54,
+      "Hyperdiploid": 51,
+      "Hypodiploid": 16,
+      "MLL": 18,
+      "Ph+ (BCR-ABL1)": 16,
+      "T-ALL": 45,
+      "TCF3-PBX1": 22
+    }
+  },
+  "Breast_GSE45827": {
+    "source": "https://sbcb.inf.ufrgs.br/data/cumida/Genes/Breast/GSE45827/Breast_GSE45827.csv",
+    "raw_sha256": "24b88d07d67ca3d0e350acf563e131059807df08ed60365c41e6627704869fc8",
+    "processed_sha256": "1521863366b3f64b3ba188b2607540f6bb971b5dfc8797d69df9387d9f2dc445",
+    "samples": 151,
+    "probes_in_raw": 54675,
+    "probes_kept": 5000,
+    "labels_changed_from_cumida": 0,
+    "excluded": 0,
+    "classes": {
+      "HER": 30,
+      "basal": 41,
+      "cell_line": 14,
+      "luminal_A": 29,
+      "luminal_B": 30,
+      "normal": 7
+    }
+  },
+  "Renal_GSE53757": {
+    "source": "https://sbcb.inf.ufrgs.br/data/cumida/Genes/Renal/GSE53757/Renal_GSE53757.csv",
+    "raw_sha256": "b4d29f2d5e60424c0d8af9600e67ba7b7b2cc4ef9a60ec38020747acec0a40d8",
+    "processed_sha256": "e728d6df5391bb6162c68d6a5679cc06cb42f29faa1c8c497b5301ba9a2cd288",
+    "samples": 143,
+    "probes_in_raw": 54675,
+    "probes_kept": 5000,
+    "labels_changed_from_cumida": 16,
+    "excluded": 2,
+    "classes": {
+      "ccRCC": 70,
+      "normal": 71
+    }
+  },
+  "Renal_GSE66270": {
+    "source": "https://sbcb.inf.ufrgs.br/data/cumida/Genes/Renal/GSE66270/Renal_GSE66270.csv",
+    "raw_sha256": "33dd797f5efe60f85d76e636f91e580f91583e64e47d54e4bbabbdd46b9d022a",
+    "processed_sha256": "b181b29cb0e293b205c34b38af599f126f7fb31ea18f4bac09b32c3952e5f89c",
+    "samples": 28,
+    "probes_in_raw": 54675,
+    "probes_kept": 5000,
+    "labels_changed_from_cumida": 0,
+    "excluded": 0,
+    "classes": {
+      "ccRCC": 14,
+      "normal": 14
+    }
+  }
+}
